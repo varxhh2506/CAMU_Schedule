@@ -157,6 +157,7 @@ slot.html
 ```
 
 ## OUTPUT:
+![alt text](<Screenshot (90).png>)
 
 
 ## RESULT:
